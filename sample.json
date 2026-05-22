@@ -1,0 +1,14 @@
+[
+  {
+    "q": "What is the capital of Nigeria?",
+    "a": "The capital of Nigeria is Abuja. It became the official capital in December 1991, replacing Lagos."
+  },
+  {
+    "q": "What is ACM?",
+    "a": "ACM, the Association for Computing Machinery, is the world's largest educational and scientific computing society."
+  },
+  {
+    "q": "How does python's json module load data?",
+    "a": "It uses `json.load()` for file objects and `json.loads()` for string objects to deserialize JSON format to Python objects."
+  }
+]
